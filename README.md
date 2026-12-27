@@ -1,3 +1,5 @@
+Archive: https://doi.org/10.5281/zenodo.25679877 (Concept DOI: https://doi.org/10.5281/zenodo.25679876)
+
 # Quasi-everywhere density positivity and Hohenberg–Kohn uniqueness for interacting Coulomb systems
 
 **Peiwei Wu** (corresponding author, z5682221@gmail.com) and **Qian Peng**  
